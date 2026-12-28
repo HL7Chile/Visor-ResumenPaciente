@@ -19,11 +19,12 @@ No necesitas conocimientos técnicos para comenzar:
 
 # Para Instalar
 
-1. **Descargue todos los archivos** (Total de 26)
-2. **Instale el Compresor 7z** es gratuito [Descargar 7-Zip](https://www.7-zip.org/)
-3. **Inicie la descopmresión del archivo 1** *Visor Clinico IPS-CL_1.0.3_x64-setup.zip.001*
-4. Seleccione descomprimir por medio de **7z**
-5. **Listo!!** solo debe instalar el ejecutable
+1. **Descargue todos los archivos** (Total de 26) (Para eso pinche el botón Verde Code y seleccione **Download Zip**)
+2. **Descomprima** los 26 archivos en una misma carpeta
+3. **Instale el Compresor 7z** es gratuito [Descargar 7-Zip](https://www.7-zip.org/)
+4. **Inicie la descopmresión del archivo 1** *Visor Clinico IPS-CL_1.0.3_x64-setup.zip.001*
+5. Seleccione descomprimir por medio de **7z**
+6. **Listo!!** solo debe instalar el ejecutable
 
 ---
 
