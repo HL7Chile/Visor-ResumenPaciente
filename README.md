@@ -1,4 +1,4 @@
-**¡Bienvenido al Visor Clínico IPS-CL!**
+# ¡Bienvenido al Visor Clínico IPS-CL!
 
 Aquí puedes consultar un resumen con los antecedentes de salud más relevantes de una persona.
 
@@ -16,6 +16,14 @@ No necesitas conocimientos técnicos para comenzar:
 4. **Consulta la fecha del documento** para saber de cuándo es la información.
 
 **¡Comienza a explorar y familiarízate con una forma más sencilla de consultar la información clínica!**
+
+# Para Instalar
+
+1. **Descargue todos los archivos** (Total de 26)
+2. **Instale el Compresor 7z** es gratuito [Descargar 7-Zip](https://www.7-zip.org/)
+3. **Inicie la descopmresión del archivo 1** *Visor Clinico IPS-CL_1.0.3_x64-setup.zip.001*
+4. Seleccione descomprimir por medio de **7z**
+5. **Listo!!** solo debe instalar el ejecutable
 
 ---
 
